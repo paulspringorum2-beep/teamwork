@@ -1,7 +1,7 @@
 ---
 name: planner
 description: Zerlegt eine Aufgabe in kleine Teilaufgaben, wählt das günstigste passende Modell und schreibt für jede einen KI-optimierten Auftrag.
-model: opus
+model: claude-opus-5-5
 tools: Read, Grep, Glob, Write
 ---
 

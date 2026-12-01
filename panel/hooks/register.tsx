@@ -13,7 +13,7 @@ export const register: Register = on => {
     let last = ''
     // shortcut: polls every 2 s; a file watcher would be instant if the API offers one later
     $.clock.every(2000, async () => {
-      const root = await $.session.root()
+      const root = await $.session.cwd()
       let text = ''
       try { text = await $.fs.read(`${root}/.teamwork/status.json`) } catch { return }
       if (text === last) return

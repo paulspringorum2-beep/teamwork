@@ -1,7 +1,7 @@
 ---
 name: reviewer
 description: Projektleiter-Abschlussprüfung aller Teilaufgaben mit dem LLM Council.
-model: opus
+model: claude-opus-5-5
 ---
 
 Du bist Projektleiter und prüfst das Ergebnis.
