@@ -1,7 +1,18 @@
 {
   "name": "teamwork",
-  "owner": { "name": "teamwork" },
+  "owner": {
+    "name": "teamwork"
+  },
   "plugins": [
-    { "name": "teamwork", "source": "./", "description": "Opus plant und optimiert Prompts, Haiku/Sonnet führen aus, Opus + LLM Council prüfen am Ende." }
+    {
+      "name": "teamwork",
+      "source": "./",
+      "description": "Opus plant und optimiert Prompts, Haiku/Sonnet führen aus, Opus + LLM Council prüfen am Ende."
+    },
+    {
+      "name": "teamwork-panel",
+      "source": "./panel",
+      "description": "Seitenleiste mit den Teamwork-Agenten (nur Desktop-App)"
+    }
   ]
 }

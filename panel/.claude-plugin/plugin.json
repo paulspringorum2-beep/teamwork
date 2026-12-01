@@ -1,0 +1,1 @@
+{ "name": "teamwork-panel", "version": "0.1.0", "description": "Seitenleiste mit den laufenden Teamwork-Agenten und ihrem Fortschritt", "types": "./types/index.d.ts" }
