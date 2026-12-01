@@ -1,0 +1,7 @@
+{
+  "name": "teamwork",
+  "owner": { "name": "teamwork" },
+  "plugins": [
+    { "name": "teamwork", "source": "./", "description": "Opus plant und optimiert Prompts, Haiku/Sonnet führen aus, Opus + LLM Council prüfen am Ende." }
+  ]
+}
